@@ -1,0 +1,10 @@
+sv can tich luy toi thieu 130 tin chi de tot nghiep dai hoc he chinh quy
+diem trung binh tich luy GPA phai dat >= 2.0/4.0
+thoi gian dao tao toi da la 6 nam ke tu ngay nhap hoc
+hoc bong khuyen khich hoc tap sv co GPA >= 3.6 duoc xet hoc bong loai gioi
+sv co GPA tu 3.2 den duoi 3.6 duoc xet hoc bong loai kha
+dieu kien xet tot nghiep hoan thanh chuong trinh dao tao khong con no mon
+mon hoc tien quyet phai pass truoc khi dang ky mon ke tiep
+SV BI CANH BAO HOC VU NEU GPA < 1.0 SAU 2 KY LIEN TIEP
+hoc phi nop theo tung hoc ky truoc ngay 15 thang dau ky
+sv vang >30% so buoi hoc se bi cam thi mon do
